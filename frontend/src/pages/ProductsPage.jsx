@@ -41,7 +41,7 @@ const ProductsPage = () => {
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="mb-16">
             <h2 className="text-sm uppercase tracking-widest text-amber-400 mb-4">Digital Assets</h2>
-            <h3 className="text-3xl md:text-4xl font-bold text-white">Paxos-Issued Tokens</h3>
+            <h3 className="text-3xl md:text-4xl font-bold text-white">Gold Bucks-Issued Tokens</h3>
           </div>
 
           <div className="grid lg:grid-cols-3 gap-8">
