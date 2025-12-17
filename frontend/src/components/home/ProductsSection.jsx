@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Coins, DollarSign, Shield, ArrowRight } from 'lucide-react';
 import { products } from '../../data/mock';
 import { Button } from '../ui/button';
+import FlipCard from '../ui/FlipCard';
 
 const iconMap = {
   coins: Coins,
@@ -29,66 +30,25 @@ const ProductsSection = () => {
           </p>
         </div>
 
-        {/* Products Grid */}
-        <div className="grid md:grid-cols-3 gap-8">
-          {products.map((product, index) => {
+        {/* Products Grid with Flip Cards */}
+        <div className="flex flex-wrap justify-center gap-8 mb-16">
+          {products.map((product) => {
             const Icon = iconMap[product.icon] || Coins;
             return (
-              <div
+              <FlipCard
                 key={product.id}
-                className="group relative bg-gradient-to-b from-amber-400/5 to-transparent border border-amber-400/10 rounded-2xl p-8 hover:border-amber-400/30 transition-all duration-500 hover:-translate-y-2"
-                style={{ animationDelay: `${index * 100}ms` }}
-              >
-                {/* Glow Effect */}
-                <div className="absolute inset-0 rounded-2xl bg-amber-400/5 opacity-0 group-hover:opacity-100 blur-xl transition-opacity duration-500" />
-                
-                <div className="relative">
-                  {/* Icon */}
-                  <div className="w-16 h-16 rounded-xl bg-gradient-to-br from-amber-400/20 to-amber-600/20 border border-amber-400/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                    <Icon className="w-8 h-8 text-amber-400" />
-                  </div>
-
-                  {/* Symbol Badge */}
-                  <div className="inline-block px-3 py-1 bg-amber-400/10 rounded-full text-amber-400 text-xs font-medium mb-4">
-                    {product.symbol}
-                  </div>
-
-                  {/* Content */}
-                  <h4 className="text-2xl font-bold text-white mb-3 group-hover:text-amber-400 transition-colors">
-                    {product.name}
-                  </h4>
-                  <p className="text-gray-400 mb-6 leading-relaxed">
-                    {product.description}
-                  </p>
-
-                  {/* Features */}
-                  <div className="flex flex-wrap gap-2 mb-6">
-                    {product.features.map((feature, idx) => (
-                      <span
-                        key={idx}
-                        className="px-3 py-1 bg-black/50 border border-amber-900/20 rounded-full text-gray-400 text-xs"
-                      >
-                        {feature}
-                      </span>
-                    ))}
-                  </div>
-
-                  {/* Link */}
-                  <Link
-                    to="/products"
-                    className="inline-flex items-center text-amber-400 font-medium group/link"
-                  >
-                    Learn More
-                    <ArrowRight className="ml-2 w-4 h-4 group-hover/link:translate-x-1 transition-transform" />
-                  </Link>
-                </div>
-              </div>
+                icon={Icon}
+                symbol={product.symbol}
+                title={product.name}
+                description={product.description}
+                features={product.features}
+              />
             );
           })}
         </div>
 
         {/* Transparency CTA */}
-        <div className="mt-16 text-center">
+        <div className="text-center">
           <Link to="/transparency">
             <Button
               variant="outline"
