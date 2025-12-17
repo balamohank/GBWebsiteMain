@@ -9,8 +9,12 @@ export default defineConfig({
     port: 3000,
     strictPort: true,
     allowedHosts: [
-      '.emergentagent.com'
+      'localhost',
+      '127.0.0.1',
+      '.emergentagent.com',
+      'goldbucks-official.preview.emergentagent.com'
     ],
+    cors: true,
   },
   resolve: {
     alias: {
