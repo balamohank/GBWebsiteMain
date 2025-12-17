@@ -1,4 +1,25 @@
 import React from 'react';
 import { partners } from '../../data/mock';
 
-const PartnersSection = () => {\n  return (\n    <section className=\"partners\">\n      <div className=\"container\">\n        <p className=\"partners__label\">Trusted by Industry Leaders</p>\n        \n        {/* Partner Logos - Infinite Scroll Animation */}\n        <div className=\"partners__track\">\n          <div className=\"partners__list animate-marquee\">\n            {[...partners, ...partners].map((partner, index) => (\n              <div key={`${partner.id}-${index}`} className=\"partners__item\">\n                <span className=\"partners__item-name\">{partner.name}</span>\n              </div>\n            ))}\n          </div>\n        </div>\n      </div>\n    </section>\n  );\n};\n\nexport default PartnersSection;\n
+const PartnersSection = () => {
+  return (
+    <section className="partners">
+      <div className="container">
+        <p className="partners__label">Trusted by Industry Leaders</p>
+        
+        {/* Partner Logos - Infinite Scroll Animation */}
+        <div className="partners__track">
+          <div className="partners__list animate-marquee">
+            {[...partners, ...partners].map((partner, index) => (
+              <div key={`${partner.id}-${index}`} className="partners__item">
+                <span className="partners__item-name">{partner.name}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default PartnersSection;
