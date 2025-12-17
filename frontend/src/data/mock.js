@@ -4,7 +4,8 @@ export const companyInfo = {
   name: "Gold Bucks",
   tagline: "Trust in God's Currency",
   description: "Gold Bucks builds regulated blockchain and digital gold solutions for global leaders in financial services. Designed for enterprises.",
-  website: "www.goldbucks.org"
+  website: "www.goldbucks.org",
+  logo: "https://customer-assets.emergentagent.com/job_goldbucks-official/artifacts/4pg9z4w9_newlogoonly.jpeg"
 };
 
 export const navigation = [
