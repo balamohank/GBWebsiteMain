@@ -1,39 +1,12 @@
 /* ====================================
-   App Styles - Gold Bucks
+   App Container Styles
    ==================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
-
-/* Base App Styles */
 .App {
-  font-family: 'Inter', sans-serif;
-  background-color: var(--black);
-  color: var(--white);
   min-height: 100vh;
 }
 
-/* Page Transitions */
+/* Page fade-in animation */
 main {
   animation: fadeIn 0.3s ease-out;
-}
-
-/* Link Reset */
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-/* Button Icon Animation */
-.group:hover .group-hover\\:translate-x-1 {
-  transform: translateX(0.25rem);
-}
-
-/* Utility: Full Width Button */
-.w-full {
-  width: 100%;
-}
-
-/* Utility: Center Justify */
-.justify-center {
-  justify-content: center;
 }
