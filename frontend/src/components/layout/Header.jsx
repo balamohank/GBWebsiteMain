@@ -84,10 +84,10 @@ const Header = () => {
         {/* Mobile Navigation */}
         <div
           className={`lg:hidden overflow-hidden transition-all duration-500 ease-in-out ${
-            isOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
+            isOpen ? 'max-h-[500px] opacity-100' : 'max-h-0 opacity-0'
           }`}
         >
-          <div className="py-4 space-y-2 border-t border-amber-900/20">
+          <div className="py-4 space-y-2 border-t border-amber-900/20 bg-black/95 backdrop-blur-xl">
             {navigation.map((item) => (
               <Link
                 key={item.name}
