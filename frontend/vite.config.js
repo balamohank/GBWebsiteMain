@@ -8,16 +8,7 @@ export default defineConfig({
     host: '0.0.0.0',
     port: 3000,
     strictPort: true,
-    allowedHosts: [
-      'localhost',
-      '127.0.0.1',
-      '.emergentagent.com',
-      '.preview.emergentagent.com',
-      'goldbucks-official.preview.emergentagent.com'
-    ],
-    hmr: {
-      host: 'localhost'
-    }
+    allowedHosts: true,
   },
   resolve: {
     alias: {
