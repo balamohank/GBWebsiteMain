@@ -20,8 +20,8 @@ const Header = () => {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-        scrolled
-          ? 'bg-black/90 backdrop-blur-xl border-b border-amber-900/20'
+        scrolled || isOpen
+          ? 'bg-black/95 backdrop-blur-xl border-b border-amber-900/20'
           : 'bg-transparent'
       }`}
     >
