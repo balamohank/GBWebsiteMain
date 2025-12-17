@@ -13,25 +13,23 @@ const iconMap = {
 
 const ProductsSection = () => {
   return (
-    <section className="py-24 bg-gradient-to-b from-black via-amber-950/5 to-black">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+    <section className="products">
+      <div className="container">
         {/* Section Header */}
-        <div className="text-center mb-16">
-          <h2 className="text-sm uppercase tracking-widest text-amber-400 mb-4">
-            Our Digital Assets
-          </h2>
-          <h3 className="text-4xl md:text-5xl font-bold text-white mb-6">
+        <div className="section-header">
+          <h2 className="label">Our Digital Assets</h2>
+          <h3 className="heading-lg">
             Regulated, Fully-Backed
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-200"> Digital Gold</span>
+            <span className="text-gold-gradient"> Digital Gold</span>
           </h3>
-          <p className="text-gray-400 text-lg max-w-2xl mx-auto">
+          <p className="text-body" style={{ maxWidth: '42rem', margin: '1.5rem auto 0' }}>
             Gold Bucks-issued digital assets are backed by 1:1 physical gold reserves,
             held in LBMA-certified vaults with issuance overseen by leading regulators.
           </p>
         </div>
 
         {/* Products Grid with Flip Cards */}
-        <div className="flex flex-wrap justify-center gap-8 mb-16">
+        <div className="products__grid">
           {products.map((product) => {
             const Icon = iconMap[product.icon] || Coins;
             return (
@@ -48,12 +46,9 @@ const ProductsSection = () => {
         </div>
 
         {/* Transparency CTA */}
-        <div className="text-center">
+        <div className="products__cta">
           <Link to="/transparency">
-            <Button
-              variant="outline"
-              className="border-amber-400/30 text-amber-400 hover:bg-amber-400/10 group"
-            >
+            <Button variant="outline" className="btn-outline group">
               <Shield className="mr-2 w-4 h-4" />
               Gold Bucks Fosters Trust Through Verification
               <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
