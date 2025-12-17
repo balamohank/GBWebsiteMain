@@ -1,0 +1,208 @@
+.flip-card {
+  overflow: visible;
+  width: 220px;
+  height: 300px;
+}
+
+.flip-content {
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 500ms;
+  box-shadow: 0px 0px 15px 2px rgba(251, 191, 36, 0.3);
+  border-radius: 12px;
+}
+
+.flip-front, .flip-back {
+  background-color: #0a0a0a;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.flip-back {
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.flip-back::before {
+  position: absolute;
+  content: ' ';
+  display: block;
+  width: 160px;
+  height: 160%;
+  background: linear-gradient(90deg, transparent, #fbbf24, #d97706, #fbbf24, transparent);
+  animation: flipRotation 5000ms infinite linear;
+}
+
+.flip-back-content {
+  position: absolute;
+  width: 99%;
+  height: 99%;
+  background-color: #0a0a0a;
+  border-radius: 12px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.flip-icon-container {
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(251, 191, 36, 0.2), rgba(217, 119, 6, 0.1));
+  border: 1px solid rgba(251, 191, 36, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flip-icon {
+  width: 40px;
+  height: 40px;
+  color: #fbbf24;
+}
+
+.flip-hover-text {
+  color: rgba(251, 191, 36, 0.7);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.flip-card:hover .flip-content {
+  transform: rotateY(180deg);
+}
+
+@keyframes flipRotation {
+  0% {
+    transform: rotateZ(0deg);
+  }
+  100% {
+    transform: rotateZ(360deg);
+  }
+}
+
+.flip-front {
+  transform: rotateY(180deg);
+  color: white;
+}
+
+.flip-front .flip-front-content {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(180deg, rgba(251, 191, 36, 0.05), transparent);
+}
+
+.flip-front-content .flip-badge {
+  background-color: rgba(251, 191, 36, 0.15);
+  color: #fbbf24;
+  padding: 4px 14px;
+  border-radius: 20px;
+  backdrop-filter: blur(2px);
+  width: fit-content;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: 1px solid rgba(251, 191, 36, 0.3);
+}
+
+.flip-spacer {
+  flex: 1;
+}
+
+.flip-description {
+  box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.5);
+  width: 100%;
+  padding: 14px;
+  background-color: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(5px);
+  border-radius: 8px;
+  border: 1px solid rgba(251, 191, 36, 0.1);
+}
+
+.flip-title {
+  font-size: 1rem;
+  max-width: 100%;
+  margin-bottom: 8px;
+}
+
+.flip-title p {
+  margin: 0;
+  color: #fbbf24;
+}
+
+.flip-desc-text {
+  color: #888;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  margin: 0 0 10px 0;
+}
+
+.flip-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.flip-feature {
+  background: rgba(251, 191, 36, 0.1);
+  color: #d97706;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.65rem;
+}
+
+.flip-circle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background-color: #fbbf24;
+  position: relative;
+  filter: blur(15px);
+  animation: flipFloating 2600ms infinite linear;
+}
+
+.flip-circle#bottom {
+  background-color: #d97706;
+  left: 50px;
+  top: 0px;
+  width: 150px;
+  height: 150px;
+  animation-delay: -800ms;
+}
+
+.flip-circle#right {
+  background-color: #b45309;
+  left: 160px;
+  top: -80px;
+  width: 30px;
+  height: 30px;
+  animation-delay: -1800ms;
+}
+
+@keyframes flipFloating {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
