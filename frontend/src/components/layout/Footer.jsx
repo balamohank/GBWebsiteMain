@@ -31,32 +31,24 @@ const Footer = () => {
   };
 
   return (
-    <footer className="bg-black border-t border-amber-900/20">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-2 md:grid-cols-6 gap-8 lg:gap-12">
+    <footer className="footer">
+      <div className="footer__container">
+        <div className="footer__grid">
           {/* Brand Column */}
-          <div className="col-span-2">
-            <Link to="/" className="flex items-center space-x-3 mb-6">
-              <div className="w-12 h-12 rounded-lg overflow-hidden">
-                <img 
-                  src={companyInfo.logo} 
-                  alt="Gold Bucks Logo" 
-                  className="w-full h-full object-cover"
-                />
+          <div className="footer__brand">
+            <Link to="/" className="footer__logo">
+              <div className="footer__logo-img">
+                <img src={companyInfo.logo} alt="Gold Bucks Logo" />
               </div>
-              <span className="text-xl font-semibold text-white">
-                Gold <span className="text-amber-400">Bucks</span>
+              <span className="footer__logo-text">
+                Gold <span>Bucks</span>
               </span>
             </Link>
-            <p className="text-gray-500 text-sm leading-relaxed mb-6">
-              {companyInfo.tagline}
-            </p>
-            <p className="text-gray-600 text-xs mb-8">
-              {companyInfo.website}
-            </p>
+            <p className="footer__tagline">{companyInfo.tagline}</p>
+            <p className="footer__website">{companyInfo.website}</p>
             
-            {/* Social Card */}
-            <div className="hidden md:block">
+            {/* Social Card - Desktop */}
+            <div className="footer__social">
               <SocialCard />
             </div>
           </div>
@@ -64,16 +56,11 @@ const Footer = () => {
           {/* Links Columns */}
           {Object.entries(footerLinks).map(([category, links]) => (
             <div key={category}>
-              <h3 className="text-amber-400 font-semibold text-sm uppercase tracking-wider mb-4">
-                {category}
-              </h3>
-              <ul className="space-y-3">
+              <h3 className="footer__column-title">{category}</h3>
+              <ul className="footer__links">
                 {links.map((link) => (
                   <li key={link.name}>
-                    <Link
-                      to={link.href}
-                      className="text-gray-400 hover:text-amber-400 text-sm transition-colors duration-300"
-                    >
+                    <Link to={link.href} className="footer__link">
                       {link.name}
                     </Link>
                   </li>
@@ -84,18 +71,16 @@ const Footer = () => {
         </div>
 
         {/* Mobile Social Card */}
-        <div className="md:hidden flex justify-center mt-12">
+        <div className="footer__social--mobile">
           <SocialCard />
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-16 pt-8 border-t border-amber-900/20 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-gray-500 text-sm">
+        <div className="footer__bottom">
+          <p className="footer__copyright">
             © {new Date().getFullYear()} Gold Bucks. All Rights Reserved.
           </p>
-          <p className="text-gray-600 text-xs">
-            Trust in God's Currency
-          </p>
+          <p className="footer__motto">Trust in God's Currency</p>
         </div>
       </div>
     </footer>
