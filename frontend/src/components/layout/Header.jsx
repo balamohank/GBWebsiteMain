@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, ChevronDown } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { navigation, companyInfo } from '../../data/mock';
 import { Button } from '../ui/button';
 
@@ -32,11 +32,15 @@ const Header = () => {
             to="/"
             className="flex items-center space-x-3 group"
           >
-            <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center shadow-lg shadow-amber-500/20 group-hover:shadow-amber-500/40 transition-shadow duration-300">
-              <span className="text-black font-bold text-xl">G</span>
+            <div className="w-12 h-12 rounded-lg overflow-hidden shadow-lg shadow-amber-500/20 group-hover:shadow-amber-500/40 transition-shadow duration-300">
+              <img 
+                src={companyInfo.logo} 
+                alt="Gold Bucks Logo" 
+                className="w-full h-full object-cover"
+              />
             </div>
             <span className="text-xl font-semibold text-white tracking-tight">
-              Gold<span className="text-amber-400">Bucks</span>
+              Gold <span className="text-amber-400">Bucks</span>
             </span>
           </Link>
 
