@@ -39,16 +39,16 @@ const ContactPage = () => {
       value: 'contact@goldbucks.org',
       link: 'mailto:contact@goldbucks.org',
     },
-    {
-      icon: Phone,
-      title: 'Phone',
-      value: '+1 (555) 123-4567',
-      link: 'tel:+15551234567',
-    },
+    // {
+    //   icon: Phone,
+    //   title: 'Phone',
+    //   value: '+1 (555) 123-4567',
+    //   link: 'tel:+15551234567',
+    // },
     {
       icon: MapPin,
-      title: 'Headquarters',
-      value: 'New York, NY, USA',
+      title: 'Operations Address',
+      value: '30 N Gould St, Ste 4000, Sheridan, WY 82801, USA',
       link: null,
     },
   ];
@@ -223,7 +223,7 @@ const ContactPage = () => {
       </section>
 
       {/* Map Section Placeholder */}
-      <section className="py-20 border-t border-amber-900/20">
+      {/* <section className="py-20 border-t border-amber-900/20">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="bg-amber-400/5 border border-amber-400/10 rounded-3xl h-80 flex items-center justify-center">
             <div className="text-center">
@@ -233,7 +233,7 @@ const ContactPage = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 };

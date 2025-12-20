@@ -3,7 +3,8 @@
 export const companyInfo = {
   name: "Gold Bucks",
   tagline: "Trust in God's Currency",
-  description: "Gold Bucks builds regulated blockchain and digital gold solutions for global leaders in financial services. Designed for enterprises.",
+  vision: "Digitizing the Gold Market",
+  description: "Gold Bucks is a forward-thinking Web3 solution provider, bridging the gap between traditional gold markets and decentralized finance (DeFi) using blockchain technology. We aim to revolutionize the way gold is transacted, invested, and secured by offering innovative, blockchain-powered products. Our goal is to provide transparency, security, and convenience in the gold market while fostering a robust and engaged community. Our solutions will allow gold traders, investors, and enthusiasts to seamlessly engage with digital assets while keeping gold at the core of the value proposition.",
   website: "www.goldbucks.org",
   logo: "https://customer-assets.emergentagent.com/job_goldbucks-official/artifacts/4pg9z4w9_newlogoonly.jpeg"
 };
@@ -29,26 +30,26 @@ export const products = [
   {
     id: 1,
     name: "Gold Token",
-    symbol: "GBKT",
-    description: "Digital token fully backed by LBMA certified physical gold. 1 GBKT = 1 fine troy ounce of gold.",
+    symbol: "GBXAU",
+    description: "Digital token fully backed by commodities market position. 1 GBXAU = 1 gram of gold.",
     icon: "coins",
-    features: ["1:1 Gold Backed", "LBMA Certified", "Instant Settlement", "24/7 Trading"]
+    features: ["1:1 Gold Backed", "Automated Liquidity", "Instant Settlement", "24/7 Trading"]
   },
   {
     id: 2,
-    name: "Gold Dollar",
-    symbol: "GBKD",
-    description: "Gold-backed stablecoin designed for payments and settlements. Fully redeemable to USD.",
+    name: "Gold Bucks Dollar",
+    symbol: "GBUSD",
+    description: "USDT-backed stablecoin designed for payments and settlements. Fully redeemable to USDT.",
     icon: "dollar-sign",
-    features: ["USD Pegged", "Gold Reserves", "Fast Transfers", "Low Fees"]
+    features: ["USD Pegged", "USDT Reserves", "Fast Transfers", "Low Fees"]
   },
   {
     id: 3,
-    name: "Gold Vault",
-    symbol: "VAULT",
-    description: "Secure custody solution for your digital gold assets with institutional-grade security.",
+    name: "Gold Staking",
+    symbol: "Akshaya",
+    description: "Earn additional Gold Tokens by staking your GBXAU holdings in secure smart contracts.",
     icon: "shield",
-    features: ["Cold Storage", "Insurance Backed", "Multi-Sig", "Audit Trails"]
+    features: ["Onchain Storage", "High Security", "Multi-Sig", "Audit Trails"]
   }
 ];
 
@@ -73,7 +74,7 @@ export const services = [
     id: 3,
     title: "Mint & Redeem",
     subtitle: "Seamless Conversion",
-    description: "Convert between physical gold and digital tokens anytime. Fully backed redemption guaranteed.",
+    description: "Convert between physical gold and digital tokens with our physical gold partners. Fully backed redemption assured.",
     icon: "refresh-cw",
     link: "/products"
   },
@@ -90,8 +91,8 @@ export const services = [
 export const features = [
   {
     id: 1,
-    title: "Regulated & Compliant",
-    description: "Operating under strict regulatory frameworks with full transparency and oversight.",
+    title: "Transparency",
+    description: "All operations are powered by blockchain technology, ensuring full transparency and auditability.",
     icon: "check-circle"
   },
   {
@@ -114,10 +115,10 @@ export const features = [
   }
 ];
 
-export const timeline = [
+export const timelineold = [
   {
-    year: "2020",
-    title: "Company Founded",
+    year: "2021",
+    title: "Birth of idea",
     description: "Gold Bucks was established with a vision to democratize access to gold through blockchain technology."
   },
   {
@@ -136,6 +137,50 @@ export const timeline = [
     description: "Launched enterprise-grade tokenization services for institutional clients worldwide."
   }
 ];
+
+export const timeline = [
+  {
+    year: "2020",
+    title: "Ideation Phase",
+    description: "With extensive experience in fintech, the vision to enter the blockchain ecosystem was conceived, laying the foundation for Gold Bucks."
+  },
+  {
+    year: "2021",
+    title: "Consulting & Industry Engagement",
+    description: "Gold Bucks began consulting for startups and leading enterprises, delivering blockchain and forex brokerage solutions while building strong market insights."
+  },
+  {
+    year: "2023",
+    title: "Planning & Technology Development",
+    description: "A detailed feasibility study was conducted, followed by the planning and development of the Gold Bucks technology platform."
+  },
+  {
+    year: "2024",
+    title: "Community Program Launch",
+    description: "The Gold Bucks Community Program was launched, enabling community builders to earn by actively contributing to ecosystem growth."
+  },
+  {
+    year: "2024",
+    title: "Launch of GBUSD",
+    description: "Gold Bucks introduced GBUSD, a stable digital asset backed by USDT, designed to facilitate secure and stable digital transactions."
+  },
+  {
+    year: "2025",
+    title: "Launch of GBXAU",
+    description: "The flagship token GBXAU was launched, representing Digital Gold and reinforcing Gold Bucks’ vision of blockchain-based gold ownership."
+  },
+  {
+    year: "2026",
+    title: "Gold Bucks Digital University",
+    description: "The Digital University was established to create awareness and educate society on blockchain, digital assets, and emerging financial technologies."
+  },
+  {
+    year: "2026",
+    title: "Gold Bucks Akshay Launch",
+    description: "Gold Bucks introduced Akshay, a gold staking program that enables token holders to earn gold rewards by staking their digital gold assets."
+  }
+]
+
 
 export const team = [
   {
@@ -177,27 +222,52 @@ export const team = [
 ];
 
 export const stats = [
-  { label: "Gold Reserves", value: "$2.5B+" },
-  { label: "Active Users", value: "150K+" },
-  { label: "Countries", value: "80+" },
-  { label: "Daily Volume", value: "$50M+" }
+  { label: "Gold Reserves", value: "$6M+" },
+  { label: "Active Users", value: "5K+" },
+  { label: "Countries", value: "10+" },
+  { label: "Txn Volume", value: "50K+" }
 ];
 
 export const faqs = [
   {
     question: "What is Gold Bucks?",
-    answer: "Gold Bucks is a regulated blockchain infrastructure company that enables the tokenization and trading of physical gold. We bridge traditional precious metals with digital asset technology."
+    answer: "Gold Bucks is a blockchain-driven financial technology company focused on digitizing gold and building a secure ecosystem that connects traditional gold markets with modern digital asset technology."
   },
   {
-    question: "How is the gold backed?",
-    answer: "Every Gold Bucks token is backed 1:1 by physical gold stored in LBMA-certified vaults. Our reserves are regularly audited and publicly verifiable."
+    question: "What is Digital Gold at Gold Bucks?",
+    answer: "Digital Gold at Gold Bucks represents gold-backed digital assets that allow users to gain exposure to gold in a secure, transparent, and technology-enabled manner."
   },
   {
-    question: "Can I redeem tokens for physical gold?",
-    answer: "Yes, Gold Bucks tokens can be redeemed for physical gold at any time through our Mint & Redeem service, subject to minimum redemption amounts."
+    question: "What is GBXAU?",
+    answer: "GBXAU is the flagship digital gold token of Gold Bucks, designed to represent digital ownership of gold within the Gold Bucks ecosystem."
   },
   {
-    question: "Is Gold Bucks regulated?",
-    answer: "Yes, Gold Bucks operates under strict regulatory oversight and maintains the highest standards of compliance and transparency in the industry."
+    question: "What is GBUSD?",
+    answer: "GBUSD is a stable digital asset launched by Gold Bucks, backed by USDT, enabling stable value transactions and seamless participation within the ecosystem."
+  },
+  {
+    question: "How is Gold Bucks different from traditional gold investments?",
+    answer: "Gold Bucks combines the stability of gold with the efficiency of blockchain technology, offering transparency, programmability, and ease of access compared to traditional physical gold investments."
+  },
+  {
+    question: "What is the Gold Bucks Community Program?",
+    answer: "The Gold Bucks Community Program empowers individuals to participate in ecosystem growth and earn rewards by building and supporting the Gold Bucks community."
+  },
+  {
+    question: "What is Akshaya staking?",
+    answer: "Akshaya is the Gold Bucks staking program that allows digital gold token holders to stake their tokens and earn rewards in gold, promoting long-term participation and value creation."
+  },
+  {
+    question: "Is Gold Bucks suitable for beginners?",
+    answer: "Yes, Gold Bucks is designed to be accessible for both beginners and experienced users, with a strong focus on education, transparency, and ease of use."
+  },
+  {
+    question: "What is Gold Bucks Digital University?",
+    answer: "Gold Bucks Digital University is an educational initiative aimed at creating awareness and educating society about blockchain, digital assets, and financial technology."
+  },
+  {
+    question: "What is the long-term vision of Gold Bucks?",
+    answer: "The long-term vision of Gold Bucks is to build a trusted digital gold ecosystem that promotes financial inclusion, innovation, and sustainable value creation through technology."
   }
-];
+]
+

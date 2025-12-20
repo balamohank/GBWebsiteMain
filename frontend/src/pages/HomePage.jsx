@@ -11,7 +11,7 @@ const HomePage = () => {
   return (
     <main>
       <HeroSection />
-      <PartnersSection />
+      {/* <PartnersSection /> */}
       <ProductsSection />
       <ServicesSection />
       <StatsSection />

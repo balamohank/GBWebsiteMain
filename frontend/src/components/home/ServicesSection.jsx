@@ -16,9 +16,9 @@ const ServicesSection = () => {
       <div className="container">
         {/* Section Header */}
         <div className="section-header">
-          <h2 className="label">Designed for Enterprises</h2>
+          <h2 className="label">Designed for Individuals & Enterprises</h2>
           <h3 className="heading-lg">
-            A Suite of Regulated
+            A Suite of Automated
             <span className="text-gold-gradient"> Gold Products</span>
           </h3>
         </div>
@@ -27,7 +27,8 @@ const ServicesSection = () => {
         <div className="services__grid">
           {services.map((service, index) => {
             const Icon = iconMap[service.icon] || TrendingUp;
-            const isLarge = index === 0;
+            // const isLarge = index === 0;
+            const isLarge = 0;
             
             return (
               <Link
@@ -52,7 +53,7 @@ const ServicesSection = () => {
                   </div>
                 </div>
 
-                {isLarge && <div className="services__card-decoration" />}
+                {/* {isLarge && <div className="services__card-decoration" />} */}
               </Link>
             );
           })}

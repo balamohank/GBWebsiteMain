@@ -14,7 +14,7 @@ const Footer = () => {
     Company: [
       { name: 'About Us', href: '/about' },
       { name: 'Careers', href: '/about' },
-      { name: 'Newsroom', href: '/about' },
+      // { name: 'Newsroom', href: '/about' },
       { name: 'Contact', href: '/contact' },
     ],
     Resources: [
@@ -45,7 +45,7 @@ const Footer = () => {
               </span>
             </Link>
             <p className="footer__tagline">{companyInfo.tagline}</p>
-            <p className="footer__website">{companyInfo.website}</p>
+            {/* <p className="footer__website">{companyInfo.website}</p> */}
             
             {/* Social Card - Desktop */}
             <div className="footer__social">

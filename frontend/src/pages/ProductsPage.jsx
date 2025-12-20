@@ -29,7 +29,7 @@ const ProductsPage = () => {
               Our <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-200">Products</span>
             </h1>
             <p className="text-xl text-gray-400 leading-relaxed">
-              Discover our suite of regulated blockchain products designed for enterprises.
+              Discover our suite of automated blockchain products designed for individuals and enterprises.
               From digital gold tokens to institutional custody solutions.
             </p>
           </div>
@@ -41,7 +41,7 @@ const ProductsPage = () => {
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="mb-16">
             <h2 className="text-sm uppercase tracking-widest text-amber-400 mb-4">Digital Assets</h2>
-            <h3 className="text-3xl md:text-4xl font-bold text-white">Gold Bucks-Issued Tokens</h3>
+            <h3 className="text-3xl md:text-4xl font-bold text-white">Gold Bucks-Flagship Tokens</h3>
           </div>
 
           <div className="grid lg:grid-cols-3 gap-8">

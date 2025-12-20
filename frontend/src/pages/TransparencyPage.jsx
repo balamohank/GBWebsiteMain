@@ -34,8 +34,8 @@ const TransparencyPage = () => {
   const pillars = [
     {
       icon: Lock,
-      title: 'Regulated Operations',
-      description: 'Operating under strict regulatory frameworks with comprehensive oversight from leading financial authorities.',
+      title: 'Trust & Systems Focused',
+      description: 'Leveraging intelligent automation to deliver seamless, transparent, and auditable operations.',
     },
     {
       icon: Eye,
@@ -45,7 +45,7 @@ const TransparencyPage = () => {
     {
       icon: Scale,
       title: '1:1 Backing',
-      description: 'Every token is backed by physical gold stored in LBMA-certified vaults, redeemable at any time.',
+      description: 'Every token is backed by global market position and redeemable at any time.',
     },
   ];
 
@@ -63,11 +63,11 @@ const TransparencyPage = () => {
               <Shield className="w-10 h-10 text-amber-400" />
             </div>
             <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">
-              Regulation & <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-200">Transparency</span>
+              Automation & <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-200">Transparency</span>
             </h1>
             <p className="text-xl text-gray-400 leading-relaxed">
-              Gold Bucks maintains the highest standards of regulatory compliance
-              and operational transparency in the digital asset industry.
+                  Gold Bucks is built on a foundation of automation and end-to-end transparency, 
+                  ensuring every process is streamlined, traceable, and verifiable across our digital asset ecosystem.
             </p>
           </div>
         </div>
@@ -98,7 +98,7 @@ const TransparencyPage = () => {
       </section>
 
       {/* Reports Section */}
-      <section className="py-20 border-t border-amber-900/20 bg-gradient-to-b from-amber-950/5 to-black">
+      {/* <section className="py-20 border-t border-amber-900/20 bg-gradient-to-b from-amber-950/5 to-black">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-sm uppercase tracking-widest text-amber-400 mb-4">Verification</h2>
@@ -137,10 +137,10 @@ const TransparencyPage = () => {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Regulatory Framework */}
-      <section className="py-20 border-t border-amber-900/20">
+      {/* <section className="py-20 border-t border-amber-900/20">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
@@ -187,7 +187,7 @@ const TransparencyPage = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* FAQ Section */}
       <section className="py-20 border-t border-amber-900/20">

@@ -41,8 +41,8 @@ const AboutPage = () => {
               </p>
               <p className="text-gray-400 text-lg leading-relaxed">
                 Our platform enables anyone to trade, hold, and transfer gold digitally,
-                while maintaining the security and backing of physical gold stored in
-                world-class vaults.
+                while maintaining the security and backing of gold position  hedged in
+                Global Markets.
               </p>
             </div>
 
@@ -119,7 +119,7 @@ const AboutPage = () => {
       </section>
 
       {/* Team Section */}
-      <section className="py-20 border-t border-amber-900/20">
+      {/* <section className="py-20 border-t border-amber-900/20">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-sm uppercase tracking-widest text-amber-400 mb-4">Leadership</h2>
@@ -132,7 +132,7 @@ const AboutPage = () => {
                 key={member.id}
                 className="group bg-gradient-to-b from-amber-400/5 to-transparent border border-amber-400/10 rounded-2xl p-8 text-center hover:border-amber-400/30 transition-all duration-500 hover:-translate-y-2"
               >
-                {/* Avatar Placeholder */}
+                {/* Avatar Placeholder */}{/*
                 <div className="w-24 h-24 mx-auto mb-6 rounded-full bg-gradient-to-br from-amber-400/20 to-amber-600/20 border border-amber-400/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
                   <User className="w-12 h-12 text-amber-400/50" />
                 </div>
@@ -145,7 +145,7 @@ const AboutPage = () => {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* CTA Section */}
       <section className="py-20 border-t border-amber-900/20">
