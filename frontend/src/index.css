@@ -441,16 +441,6 @@ a {
   gap: 0.5rem;
 }
 
-.header__mobile-btn {
-  display: none;
-}
-
-@media (max-width: 1023px) {
-  .header__mobile-btn {
-    display: flex;
-  }
-}
-
 /* ====================================
    Hero Section
    ==================================== */
