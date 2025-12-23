@@ -3,9 +3,6 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Sparkles } from 'lucide-react';
 import { Button } from '../ui/button';
 import { companyInfo } from '../../data/mock';
-import heroBg from '@/assets/images/homepage.jpg'; 
-// or: ../../assets/images/hero-bg.jpg
-
 
 const HeroSection = () => {
   const containerRef = useRef(null);
@@ -32,31 +29,24 @@ const HeroSection = () => {
       className="hero"
       style={{ '--mouse-x': '50%', '--mouse-y': '50%' }}
     >
-      {/* Background Effects */}
+      {/* Background Image and Effects */}
       <div className="hero__bg">
+        {/* Background Image */}
+        <div className="hero__bg-image" />
+        
+        {/* Dark Overlay for text visibility */}
+        <div className="hero__bg-overlay" />
+        
+        {/* Mouse-following gradient */}
         <div
           className="hero__bg-gradient"
           style={{
-            background: `radial-gradient(circle at var(--mouse-x) var(--mouse-y), rgba(251, 191, 36, 0.15) 0%, transparent 50%)`
+            background: `radial-gradient(circle at var(--mouse-x) var(--mouse-y), rgba(251, 191, 36, 0.1) 0%, transparent 50%)`
           }}
         />
-        <div className="hero__bg-grid" />
         
-        {/* Floating particles */}
-        <div className="hero__particles">
-          {[...Array(20)].map((_, i) => (
-            <div
-              key={i}
-              className="hero__particle animate-pulse"
-              style={{
-                left: `${Math.random() * 100}%`,
-                top: `${Math.random() * 100}%`,
-                animationDelay: `${Math.random() * 3}s`,
-                animationDuration: `${2 + Math.random() * 3}s`
-              }}
-            />
-          ))}
-        </div>
+        {/* Subtle grid pattern */}
+        <div className="hero__bg-grid" />
       </div>
 
       {/* Content */}
