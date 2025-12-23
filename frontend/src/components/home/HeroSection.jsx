@@ -3,6 +3,9 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Sparkles } from 'lucide-react';
 import { Button } from '../ui/button';
 import { companyInfo } from '../../data/mock';
+import heroBg from '@/assets/images/homepage.jpg'; 
+// or: ../../assets/images/hero-bg.jpg
+
 
 const HeroSection = () => {
   const containerRef = useRef(null);

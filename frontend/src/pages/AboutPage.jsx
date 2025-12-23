@@ -50,7 +50,7 @@ const AboutPage = () => {
               {[
                 { icon: Target, title: 'Our Vision', desc: 'Making gold accessible to everyone through blockchain technology' },
                 { icon: Shield, title: 'Security First', desc: 'Enterprise-grade security with full regulatory compliance' },
-                { icon: Globe, title: 'Global Reach', desc: 'Serving customers across 80+ countries worldwide' },
+                { icon: Globe, title: 'Global Reach', desc: 'Serving customers across 10+ countries worldwide' },
                 { icon: User, title: 'User Focused', desc: 'Building products that prioritize user experience' },
               ].map((item, idx) => (
                 <div key={idx} className="bg-amber-400/5 border border-amber-400/10 rounded-2xl p-6 hover:border-amber-400/30 transition-all duration-300">
