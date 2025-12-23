@@ -396,12 +396,16 @@ a {
 }
 
 .header__mobile-btn {
-
   padding: 0.5rem;
-  color: var(--gray-300);
+  color: var(--white);
   background: none;
   border: none;
   cursor: pointer;
+  z-index: 50;
+}
+
+.header__mobile-btn:hover {
+  color: var(--gold-400);
 }
 
 .header__mobile-nav {
