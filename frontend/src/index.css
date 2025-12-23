@@ -396,24 +396,40 @@ a {
 }
 
 .header__mobile-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   padding: 0.5rem;
   color: var(--white);
   background: none;
   border: none;
   cursor: pointer;
-  z-index: 50;
+  z-index: 100;
 }
 
 .header__mobile-btn:hover {
   color: var(--gold-400);
 }
 
+@media (min-width: 1024px) {
+  .header__mobile-btn {
+    display: none;
+  }
+}
+
 .header__mobile-nav {
+  display: block;
   overflow: hidden;
   background: var(--black);
   transition: all var(--transition-slow);
   max-height: 0;
   opacity: 0;
+}
+
+@media (min-width: 1024px) {
+  .header__mobile-nav {
+    display: none;
+  }
 }
 
 
