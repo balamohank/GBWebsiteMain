@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { companyInfo } from '../../data/mock';
 import SocialCard from '../ui/SocialCard';
+import logo2 from '@/assets/images/GBLogo.png'; 
 
 const Footer = () => {
   const footerLinks = {
@@ -14,7 +15,7 @@ const Footer = () => {
     Company: [
       { name: 'About Us', href: '/about' },
       { name: 'Careers', href: '/about' },
-      { name: 'Newsroom', href: '/about' },
+      // { name: 'Newsroom', href: '/about' },
       { name: 'Contact', href: '/contact' },
     ],
     Resources: [
@@ -38,14 +39,14 @@ const Footer = () => {
           <div className="footer__brand">
             <Link to="/" className="footer__logo">
               <div className="footer__logo-img">
-                <img src={companyInfo.logo} alt="Gold Bucks Logo" />
+                <img src={logo2} alt="Gold Bucks Logo" />
               </div>
               <span className="footer__logo-text">
                 Gold <span>Bucks</span>
               </span>
             </Link>
             <p className="footer__tagline">{companyInfo.tagline}</p>
-            <p className="footer__website">{companyInfo.website}</p>
+            {/* <p className="footer__website">{companyInfo.website}</p> */}
             
             {/* Social Card - Desktop */}
             <div className="footer__social">

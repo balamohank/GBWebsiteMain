@@ -396,18 +396,12 @@ a {
 }
 
 .header__mobile-btn {
-  display: block;
+
   padding: 0.5rem;
   color: var(--gray-300);
   background: none;
   border: none;
   cursor: pointer;
-}
-
-@media (min-width: 1024px) {
-  .header__mobile-btn {
-    display: none;
-  }
 }
 
 .header__mobile-nav {
@@ -418,11 +412,6 @@ a {
   opacity: 0;
 }
 
-@media (min-width: 1024px) {
-  .header__mobile-nav {
-    display: none;
-  }
-}
 
 .header__mobile-nav--open {
   max-height: 500px;
@@ -446,6 +435,16 @@ a {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
+}
+
+.header__mobile-btn {
+  display: none;
+}
+
+@media (max-width: 1023px) {
+  .header__mobile-btn {
+    display: flex;
+  }
 }
 
 /* ====================================
@@ -549,7 +548,7 @@ a {
 }
 
 .hero__subtitle {
-  font-size: 1.25rem;
+  font-size: 1.0rem;
   color: var(--gray-400);
   max-width: 48rem;
   margin: 0 auto 3rem;

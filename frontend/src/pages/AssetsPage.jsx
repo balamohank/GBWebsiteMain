@@ -25,8 +25,8 @@ const AssetsPage = () => {
               Digital <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-200">Assets</span>
             </h1>
             <p className="text-xl text-gray-400 leading-relaxed">
-              Explore our range of regulated, fully-backed digital gold assets.
-              Each token represents real physical gold stored in secure vaults.
+              Explore our range of decentralized, fully-backed digital gold assets.
+              Each token represents value of real physical gold traded in global markets.
             </p>
           </div>
         </div>
@@ -87,13 +87,13 @@ const AssetsPage = () => {
                           Learn More
                           <ArrowRight className="ml-2 w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
                         </Button>
-                        <Button
+                        {/* <Button
                           variant="outline"
                           className="border-amber-400/30 text-amber-400 hover:bg-amber-400/10"
                         >
                           <FileText className="mr-2 w-4 h-4" />
                           View Audit Report
-                        </Button>
+                        </Button> */}
                       </div>
                     </div>
                   </div>
@@ -113,7 +113,7 @@ const AssetsPage = () => {
               Transparency First
             </h2>
             <p className="text-gray-400 text-lg max-w-2xl mx-auto mb-8">
-              All Gold Bucks assets are regularly audited by leading accounting firms.
+              All Gold Bucks assets are built on blockchain technology and transparent processes.
               View our transparency reports to verify our gold reserves.
             </p>
             <Link to="/transparency">

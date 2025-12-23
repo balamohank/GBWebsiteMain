@@ -3,6 +3,9 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Sparkles } from 'lucide-react';
 import { Button } from '../ui/button';
 import { companyInfo } from '../../data/mock';
+import heroBg from '@/assets/images/homepage.jpg'; 
+// or: ../../assets/images/hero-bg.jpg
+
 
 const HeroSection = () => {
   const containerRef = useRef(null);
@@ -66,13 +69,12 @@ const HeroSection = () => {
 
         {/* Main Headline */}
         <h1 className="hero__title animate-slide-up">
-          <span className="text-gold-gradient">{companyInfo.tagline}</span>
+          <span className="text-gold-gradient">{companyInfo.vision}</span>
         </h1>
 
         {/* Subheadline */}
         <p className="hero__subtitle animate-slide-up delay-200">
-          Global leaders use Gold Bucks to build their blockchain and digital gold solutions. 
-          Regulated, transparent, and fully backed.
+          {companyInfo.description}
         </p>
 
         {/* CTA Buttons */}

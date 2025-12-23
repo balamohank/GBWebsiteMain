@@ -19,12 +19,12 @@ const ProductsSection = () => {
         <div className="section-header">
           <h2 className="label">Our Digital Assets</h2>
           <h3 className="heading-lg">
-            Regulated, Fully-Backed
+            Automated, Fully-Backed
             <span className="text-gold-gradient"> Digital Gold</span>
           </h3>
           <p className="text-body" style={{ maxWidth: '42rem', margin: '1.5rem auto 0' }}>
-            Gold Bucks-issued digital assets are backed by 1:1 physical gold reserves,
-            held in LBMA-certified vaults with issuance overseen by leading regulators.
+            Gold Bucks-issued digital gold tokens are backed by 1:1 gold value,
+            covered in Commodities, Forex and Physical gold vaults.
           </p>
         </div>
 
@@ -50,7 +50,7 @@ const ProductsSection = () => {
           <Link to="/transparency">
             <Button variant="outline" className="btn-outline group">
               <Shield className="mr-2 w-4 h-4" />
-              Gold Bucks Fosters Trust Through Verification
+              Gold Bucks Fosters Trust Through open Transactions
               <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </Button>
           </Link>

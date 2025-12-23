@@ -39,16 +39,16 @@ const ContactPage = () => {
       value: 'contact@goldbucks.org',
       link: 'mailto:contact@goldbucks.org',
     },
-    {
-      icon: Phone,
-      title: 'Phone',
-      value: '+1 (555) 123-4567',
-      link: 'tel:+15551234567',
-    },
+    // {
+    //   icon: Phone,
+    //   title: 'Phone',
+    //   value: '+1 (555) 123-4567',
+    //   link: 'tel:+15551234567',
+    // },
     {
       icon: MapPin,
-      title: 'Headquarters',
-      value: 'New York, NY, USA',
+      title: 'Operations Address',
+      value: '30 N Gould St, Ste 4000, Sheridan, WY 82801, USA',
       link: null,
     },
   ];
@@ -107,7 +107,7 @@ const ContactPage = () => {
               <div className="bg-amber-400/5 border border-amber-400/10 rounded-2xl p-6">
                 <h3 className="text-white font-semibold mb-4">Office Hours</h3>
                 <div className="space-y-2 text-gray-400">
-                  <p>Monday - Friday: 9:00 AM - 6:00 PM EST</p>
+                  <p>Monday - Friday: 9:00 AM - 6:00 PM GMT</p>
                   <p>Saturday - Sunday: Closed</p>
                 </div>
               </div>
@@ -129,7 +129,7 @@ const ContactPage = () => {
                           name="name"
                           value={formData.name}
                           onChange={handleChange}
-                          placeholder="John Doe"
+                          placeholder="Mike Johnson"
                           required
                           className="pl-10 bg-black/50 border-amber-400/20 text-white placeholder:text-gray-600 focus:border-amber-400/50"
                         />
@@ -223,7 +223,7 @@ const ContactPage = () => {
       </section>
 
       {/* Map Section Placeholder */}
-      <section className="py-20 border-t border-amber-900/20">
+      {/* <section className="py-20 border-t border-amber-900/20">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="bg-amber-400/5 border border-amber-400/10 rounded-3xl h-80 flex items-center justify-center">
             <div className="text-center">
@@ -233,7 +233,7 @@ const ContactPage = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 };

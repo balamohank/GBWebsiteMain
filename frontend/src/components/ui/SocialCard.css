@@ -51,6 +51,7 @@
   box-shadow: rgba(251, 191, 36, 0.2) -7px 7px 29px 0px;
   transform-origin: bottom left;
   transition: all 1s ease-in-out;
+  cursor: pointer;
 }
 
 .social-box::before {

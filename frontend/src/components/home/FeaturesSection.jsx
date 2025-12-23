@@ -18,10 +18,10 @@ const FeaturesSection = () => {
           <h2 className="label">Trust and Transparency</h2>
           <h3 className="heading-lg">
             Technology Built Within
-            <span className="text-gold-gradient"> Regulatory Frameworks</span>
+            <span className="text-gold-gradient"> Transparent Frameworks</span>
           </h3>
           <p className="text-body" style={{ maxWidth: '42rem', margin: '1.5rem auto 0' }}>
-            Gold Bucks maintains the highest commitments to regulation, compliance,
+            Gold Bucks maintains the highest commitments to responsible finance,  security,
             and transparency in the industry.
           </p>
         </div>
