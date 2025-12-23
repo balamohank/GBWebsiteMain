@@ -7,9 +7,6 @@ import logo2 from '@/assets/images/GBLogo.png';
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const [isMobile, setIsMobile] = useState(
-    typeof window !== 'undefined' ? window.innerWidth < 1024 : false
-  );
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
 
@@ -23,31 +20,30 @@ const Header = () => {
   }, []);
 
   /* =====================
-     Mobile Detection
+     Close menu on route change
   ====================== */
   useEffect(() => {
-    const mediaQuery = window.matchMedia('(max-width: 1023px)');
-
-    const handler = (e) => setIsMobile(e.matches);
-
-    setIsMobile(mediaQuery.matches); // initial load
-    mediaQuery.addEventListener('change', handler);
-
-    return () => mediaQuery.removeEventListener('change', handler);
-  }, []);
+    setIsOpen(false);
+  }, [location.pathname]);
 
   /* =====================
-     Close menu on desktop
+     Close menu on resize to desktop
   ====================== */
   useEffect(() => {
-    if (!isMobile) setIsOpen(false);
-  }, [isMobile]);
+    const handleResize = () => {
+      if (window.innerWidth >= 1024) {
+        setIsOpen(false);
+      }
+    };
+    window.addEventListener('resize', handleResize);
+    return () => window.removeEventListener('resize', handleResize);
+  }, []);
 
   const headerClasses = `
     header
     ${scrolled ? 'header--scrolled' : ''}
     ${isOpen ? 'header--open' : ''}
-  `;
+  `.trim();
 
   return (
     <header className={headerClasses}>
@@ -64,75 +60,67 @@ const Header = () => {
             </span>
           </Link>
 
-          {/* Desktop Navigation */}
-          {!isMobile && (
-            <div className="header__desktop-nav">
-              {navigation.map((item) => (
-                <Link
-                  key={item.name}
-                  to={item.href}
-                  className={`header__nav-link ${
-                    location.pathname === item.href
-                      ? 'header__nav-link--active'
-                      : ''
-                  }`}
-                >
-                  {item.name}
-                </Link>
-              ))}
-            </div>
-          )}
+          {/* Desktop Navigation - hidden on mobile via CSS */}
+          <div className="header__desktop-nav">
+            {navigation.map((item) => (
+              <Link
+                key={item.name}
+                to={item.href}
+                className={`header__nav-link ${
+                  location.pathname === item.href
+                    ? 'header__nav-link--active'
+                    : ''
+                }`}
+              >
+                {item.name}
+              </Link>
+            ))}
+          </div>
 
-          {/* Desktop CTA */}
-          {!isMobile && (
-            <div className="header__cta">
-              <SigninButton />
-              <JoinButton className="btn-primary" />
-            </div>
-          )}
+          {/* Desktop CTA - hidden on mobile via CSS */}
+          <div className="header__cta">
+            <SigninButton />
+            <JoinButton className="btn-primary" />
+          </div>
 
-          {/* Mobile Menu Button */}
-          {isMobile && (
-            <button
-              className="header__mobile-btn"
-              onClick={() => setIsOpen(!isOpen)}
-              aria-label="Toggle menu"
-            >
-              {isOpen ? <X size={24} /> : <Menu size={24} />}
-            </button>
-          )}
+          {/* Mobile Menu Button - always in DOM, hidden on desktop via CSS */}
+          <button
+            className="header__mobile-btn"
+            onClick={() => setIsOpen(!isOpen)}
+            aria-label="Toggle menu"
+          >
+            {isOpen ? <X size={24} /> : <Menu size={24} />}
+          </button>
         </div>
 
-        {/* Mobile Navigation */}
-        {isMobile && (
-          <div
-            className={`header__mobile-nav ${
-              isOpen ? 'header__mobile-nav--open' : ''
-            }`}
-          >
-            <div className="header__mobile-menu">
-              {navigation.map((item) => (
-                <Link
-                  key={item.name}
-                  to={item.href}
-                  onClick={() => setIsOpen(false)}
-                  className={`header__nav-link ${
-                    location.pathname === item.href
-                      ? 'header__nav-link--active'
-                      : ''
-                  }`}
-                >
-                  {item.name}
-                </Link>
-              ))}
+        {/* Mobile Navigation - always in DOM, visibility controlled by CSS */}
+        <div
+          className={`header__mobile-nav ${
+            isOpen ? 'header__mobile-nav--open' : ''
+          }`}
+        >
+          <div className="header__mobile-menu">
+            {navigation.map((item) => (
+              <Link
+                key={item.name}
+                to={item.href}
+                onClick={() => setIsOpen(false)}
+                className={`header__nav-link ${
+                  location.pathname === item.href
+                    ? 'header__nav-link--active'
+                    : ''
+                }`}
+              >
+                {item.name}
+              </Link>
+            ))}
 
-              <div className="header__mobile-cta">
-                <SigninButton className="w-full" />
-                <JoinButton className="btn-primary w-full" />
-              </div>
+            <div className="header__mobile-cta">
+              <SigninButton className="w-full" />
+              <JoinButton className="btn-primary w-full" />
             </div>
           </div>
-        )}
+        </div>
       </nav>
     </header>
   );
